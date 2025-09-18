@@ -15,3 +15,12 @@
     - Netflix Gpt 
         - Search Bar
         - Movie Siggestions
+
+ # Browse Page
+    - Main Section
+        - Video background
+        - Video Title
+    - Secondary Section
+        - Movie List * n
+            - Movie Cards * n
+                   
